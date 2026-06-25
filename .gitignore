@@ -1,0 +1,9 @@
+# Собранный бинарник
+tt-key-bot
+tt-key-bot.exe
+
+# Файлы окружения 
+.env
+
+# Папка с ассетами
+assets/guide.pdf   
